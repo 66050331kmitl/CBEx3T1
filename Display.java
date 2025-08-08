@@ -7,6 +7,6 @@ public class Display implements ScoreListener {
 
     @Override
     public void onChange(ScoreEvent event) {
-
+        System.out.println(name +" live result: " + event.getScore());
     }
 }
